@@ -1,0 +1,6 @@
+{
+  "name": "VidiGen Studio AI",
+  "description": "Professional AI-powered video generation and editing studio. Generate videos from text, images, or audio with lip-sync, motion capture animation, and cinematic effects.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["AI Video Generation", "Lip-Sync", "Motion Capture Animation", "Multi-clip Editing"]
+}
